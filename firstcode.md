@@ -17,7 +17,7 @@
 You wrote your first lines of code!
 
 -----------------------------------------------------------------------------
-### Write adds an automatic newline!
+### WriteLine appends a new line after the output!
 ```
 > Console.WriteLine("Congratulations!");
 > Console.Write("You wrote your first lines of code.");
