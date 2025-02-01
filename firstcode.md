@@ -1,4 +1,4 @@
-# Exercise - Write your first code
+# :earth_asia: Exercise - Write your first code
 
 ## Printing Hello World!
 ```
