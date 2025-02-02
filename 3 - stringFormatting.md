@@ -25,5 +25,5 @@ Console.WriteLine("c:\\source\\repos");
 > Console.WriteLine(@"    c:\source\repos    
 >    |    (this is where your code goes)");
 ```
-> <pre>c:\source\repos 
+> <pre>    c:\source\repos 
 >   |   (this is where your code goes) </pre>
