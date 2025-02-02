@@ -1,4 +1,4 @@
-# Perform basic string formatting in C#
+# :scissors:Perform basic string formatting in C#
 ## Inserting a double-quotation mark inside a literal string
 ```
 > Console.WriteLine("Hello \"World\"");
