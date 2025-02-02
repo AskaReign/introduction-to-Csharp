@@ -27,3 +27,14 @@ Console.WriteLine("c:\\source\\repos");
 ```
 > <pre>    c:\source\repos 
 >   |   (this is where your code goes) </pre>
+<br/>
+
+## :four: Unicode escape characters
+> [!NOTE]
+> This is a complicated subject, and this module is only aiming at showing you what is possible. Read the course material.
+```
+// Kon'nichiwa World 
+Console.WriteLine("\u3053\u3093\u306B\u3061\u306F World!"); 
+```
+> こんにちは World!
+<br/>
