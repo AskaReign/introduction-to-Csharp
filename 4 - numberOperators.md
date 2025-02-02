@@ -2,3 +2,4 @@
 ## :one: Perform addition with implicit data conversion
 ## :two: Perform math operations
 ## :three: Increment and decrement values
+## :game_die: Challenge: Convert Fahrenheit to Celsius
