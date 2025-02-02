@@ -1,11 +1,14 @@
 # :scissors:Perform basic string formatting in C#
-## Inserting a double-quotation mark inside a literal string
+
+## :one: Inserting a double-quotation mark inside a literal string
 ```
 > Console.WriteLine("Hello \"World\"");
 ```
 > Hello "World"!
+<br/>
 
-## Display a file path
+## :two: Display a file path
+
 ```
 Console.WriteLine("c:\source\repos");
 ```
@@ -14,3 +17,13 @@ Console.WriteLine("c:\source\repos");
 Console.WriteLine("c:\\source\\repos");
 ```
 > :heavy_check_mark: c:\source\repos
+<br/>
+
+## :three: Verbatim string literal
+**To create a verbatim string, use the @ directive before the literal string.**
+```
+> Console.WriteLine(@"    c:\source\repos    
+>    |    (this is where your code goes)");
+```
+> c:\source\repos    
+> <pre>  |   (this is where your code goes) </pre>
