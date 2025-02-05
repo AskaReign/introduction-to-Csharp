@@ -10,6 +10,7 @@
        
 <details>
   <summary>Other Details</summary>
+  <a href="https://code-maze.com/csharp-controlling-precision-of-decimal-numbers/">Controlling Precision of Decimal Numbers in C#</a>
 </details>
 <details>
   <summary>Summary</summary>
