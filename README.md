@@ -9,7 +9,7 @@
 
 ### Chapter Projects
 - [x] **Guided Project 1** - Calculate and Print Student Grades
-- [x] **Guided Project 2** - Calculate Final GPA
+- [x] [**Guided Project 2**](https://github.com/AskaReign/Foundational-Csharp-with-Microsoft/blob/main/Chapter1/Project1.md) - Calculate Final GPA
        
 <details>
   <summary>Other Details</summary>
