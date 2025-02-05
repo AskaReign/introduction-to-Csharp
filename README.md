@@ -15,11 +15,6 @@
   <summary>Other Details</summary>
   <a href="https://code-maze.com/csharp-controlling-precision-of-decimal-numbers/">Controlling Precision of Decimal Numbers in C#</a>
 </details>
-<details>
-  <summary>Summary</summary>
-  <p>My goal was to build an application that takes course information for a student, calculates the overall GPA, and displays the results.
-To accomplish this, I declared and assigned values to variables of different data types, performed numeric operations, and used type casting to achieve accurate results. I also used the WriteLine() method and character escape sequences to format the output.</p>
-</details>
 
 ## :two: Create and Run Simple C# Console Applications
 <details>
