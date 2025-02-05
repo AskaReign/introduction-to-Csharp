@@ -1,5 +1,6 @@
 # Chapter 1: Foundational C# with Microsoft
-## :one: Write Your First Code Using C#
+
+## [:one: Write Your First Code Using C#](https://github.com/AskaReign/Foundational-Csharp-with-Microsoft/tree/main/Chapter1)
 
 - [x] Write your first C# code
 - [x] Store and Retrieve Data Using Literal and Variable Values
