@@ -12,7 +12,7 @@ To accomplish this, I declared and assigned values to **variables** of different
 - [x] **Guided Project** - Calculate Final GPA
        
 <details>
-  <summary>Useful Links</summary>
+  <summary>Helpful Links</summary>
   <a href="https://code-maze.com/csharp-controlling-precision-of-decimal-numbers/">Controlling Precision of Decimal Numbers in C#</a>
 </details>
 
