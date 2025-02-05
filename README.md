@@ -2,14 +2,14 @@
 
 ## [:one: Write Your First Code Using C#](https://github.com/AskaReign/Foundational-Csharp-with-Microsoft/tree/main/Chapter1)
 
-- [x] 1. Write your first C# code
-- [x] 2. Store and Retrieve Data Using Literal and Variable Values
-- [x] 3. Perform Basic String Formatting
-- [x] 4. Perform Basic Operations on Numbers
+- 1. [x] Write your first C# code
+- 2. [x] Store and Retrieve Data Using Literal and Variable Values
+- 3. [x] Perform Basic String Formatting
+- 4. [x] Perform Basic Operations on Numbers
 
 ### Chapter Projects
-- [x] **Guided Project 1** - Calculate and Print Student Grades
-- [x] [**Guided Project 2**](https://github.com/AskaReign/Foundational-Csharp-with-Microsoft/blob/main/Chapter1/Project1.md) - Calculate Final GPA
+- 1. [x] **Guided Project 1** - Calculate and Print Student Grades
+- 2. [x] [**Guided Project 2**](https://github.com/AskaReign/Foundational-Csharp-with-Microsoft/blob/main/Chapter1/Project1.md) - Calculate Final GPA
        
 <details>
   <summary><h3>Helfpul Links<h3/></summary>
