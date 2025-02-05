@@ -12,7 +12,7 @@
 - [x] [**Guided Project 2**](https://github.com/AskaReign/Foundational-Csharp-with-Microsoft/blob/main/Chapter1/Project1.md) - Calculate Final GPA
        
 <details>
-  <summary>Helfpul Links</summary>
+  <summary><h3>Helfpul Links<h3/></summary>
   <a href="https://code-maze.com/csharp-controlling-precision-of-decimal-numbers/">Controlling Precision of Decimal Numbers in C#</a>
 </details>
 
