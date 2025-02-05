@@ -16,11 +16,23 @@
   <a href="https://code-maze.com/csharp-controlling-precision-of-decimal-numbers/">Controlling Precision of Decimal Numbers in C#</a>
 </details>
 
+[----------------------------------------------------------------]:#
+
 ## :two: Create and Run Simple C# Console Applications
+- 1. [ ] Install and Configure Visual Studio Code
+- 2. [ ] Call Methods from the .NET Class Library using C#
+
+
+### Chapter Projects
+- 1. [x] [**Guided Project**](link) - Develop foreach and if-elseif-else Structures to Process Array Data
+- 2. [x] [**Challenge Project**](link) - Develop foreach and if-elseif-else Structures to Process Array Data
+       
 <details>
-  <summary>Units</summary>
+  <summary><h3>Helfpul Links<h3/></summary>
+  <a href="#nothing">Nothing</a>
 </details>
 
+[----------------------------------------------------------------]:#
 ## :three: Add Logic to C# Console Applications
 <details>
   <summary>Units</summary>
