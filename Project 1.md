@@ -13,7 +13,7 @@ Psychology 101      4       3
 Final GPA:          3.35
 ```
 ## C# Code
-```
+```C#
 string studentName = "Sophia Johnson";
 string course1Name = "English 101";
 string course2Name = "Algebra 101";
