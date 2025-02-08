@@ -27,3 +27,6 @@ Console.WriteLine(roll);
 - They must have access to the **state of the application** to work properly.
 - They are built in such a way that they rely on values stored in **memory** by previous lines of code that have already been executed. 
 - They **modify the state of the application** by updating values or storing new values in **memory**.
+
+> [!NOTE]
+> A single class can support **both** stateful and stateless methods. However, when you need to call stateful methods, you must first create an **instance** of the class so that the   method can access state.
