@@ -25,6 +25,7 @@ dotnet build
 ```bash
 dotnet run
 ```
+- This command depends on the dotnet build command to build the code.
 
 ### 📔 Notes
 
