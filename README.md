@@ -19,13 +19,13 @@
 [----------------------------------------------------------------]:#
 
 ## :two: Create and Run Simple C# Console Applications
-- 1. [ ] Install and Configure Visual Studio Code
+- 1. [x] Install and Configure Visual Studio Code
 - 2. [ ] Call Methods from the .NET Class Library using C#
 
 
 ### Chapter Projects
-- 1. [x] [**Guided Project**](link) - Develop foreach and if-elseif-else Structures to Process Array Data
-- 2. [x] [**Challenge Project**](link) - Develop foreach and if-elseif-else Structures to Process Array Data
+- 1. [ ] [**Guided Project**](link) - Develop foreach and if-elseif-else Structures to Process Array Data
+- 2. [ ] [**Challenge Project**](link) - Develop foreach and if-elseif-else Structures to Process Array Data
        
 <details>
   <summary><h3>Helfpul Links<h3/></summary>
