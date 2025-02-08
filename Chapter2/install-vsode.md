@@ -8,7 +8,10 @@ dotnet new console -o ./CsharpProjects/TestProject
 - The **command:** new console in this example.
 - The command **arguments**: -o ./CsharpProjects/TestProject in this example.
 - **-o** stands for **output directory**. It specifies where the new project will be created.
-### The code below will create a new console application in the current working directory
+> [!NOTE]
+> Command **arguments** are optional parameters that can be used to provide additional information.
+  
+#### ✔️ The code below will create a new console application in the current working directory
 ```Bash
 dotnet new console 
 ```
