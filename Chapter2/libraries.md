@@ -10,9 +10,20 @@ When you need to find a book, a public library is a good place to look. After al
 ### Even data types are part of the .NET Class Library
 - For example, the string class has methods for converting text to uppercase and lowercase (ToUpper and ToLower).
 
-## :Call the methods of a .NET class
+## 🟢 Call the methods of a .NET class
 ```C#
 Random dice = new Random();
 int roll = dice.Next(1, 7);
 Console.WriteLine(roll);
 ```
+## 🟢 Stateful versus stateless methods
+- In software development projects, the term **state** is used to describe the **condition of the execution environment** at a specific moment in time.
+### 🚀 Stateless Methods (Static Methods):
+- They Don't rely on the **current state of the application** to work properly.
+- They Are implemented so that they can work **without** referencing or changing any values already stored in **memory**.
+- For example, the **Console.WriteLine()** method doesn't rely on any **values stored in memory**. It performs its function and finishes without impacting the **state of the application** in any way.
+
+### 🧩 Stateful Methods (Instance Methods):
+- They must have access to the **state of the application** to work properly.
+- They are built in such a way that they rely on values stored in **memory** by previous lines of code that have already been executed. 
+- They **modify the state of the application** by updating values or storing new values in **memory**.
