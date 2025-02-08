@@ -21,12 +21,23 @@ Console.WriteLine(roll);
 ### 🚀 Stateless Methods (Static Methods):
 - They Don't rely on the **current state of the application** to work properly.
 - They Are implemented so that they can work **without** referencing or changing any values already stored in **memory**.
-- For example, the **Console.WriteLine()** method doesn't rely on any **values stored in memory**. It performs its function and finishes without impacting the **state of the application** in any way.
+- Example:
+```C#
+Console.WriteLine();
+```
 
 ### 🧩 Stateful Methods (Instance Methods):
 - They must have access to the **state of the application** to work properly.
 - They are built in such a way that they rely on values stored in **memory** by previous lines of code that have already been executed. 
 - They **modify the state of the application** by updating values or storing new values in **memory**.
+- In the example below, .Next() is a stateful method:
+```C#
+Random dice = new Random();
+int roll = dice.Next(1, 7);
+Console.WriteLine(roll);
+```
+> **Key Point**: 
+> The state of the Random instance influences the output of .Next(), so it could be considered stateful **as long as the state of the Random object persists**.
 
 > [!NOTE]
 > A single class can support **both** stateful and stateless methods. However, when you need to call stateful methods, you must first create an **instance** of the class so that the   method can access state.
