@@ -20,7 +20,8 @@
 
 ## :two: Create and Run Simple C# Console Applications
 - 1. [x] Install and Configure Visual Studio Code
-- 2. [ ] Call Methods from the .NET Class Library using C#
+- 2. [x] Call Methods from the .NET Class Library using C#
+- 3. [ ] 
 
 
 ### Chapter Projects
