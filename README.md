@@ -1,4 +1,4 @@
-# Chapter 1: Foundational C# with Microsoft
+# Foundational C# with Microsoft
 
 ## [:one: Write Your First Code Using C#](https://github.com/AskaReign/Foundational-Csharp-with-Microsoft/tree/main/Chapter1)
 
