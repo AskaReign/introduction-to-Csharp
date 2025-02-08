@@ -1,8 +1,10 @@
 # Project 1 - Calculate final GPA
 
 ## Expected Output:
-Student: Sophia Johnson
+
 ```
+Student: Sophia Johnson
+
 Course              Grade   Credit Hours	
 English 101         4       3
 Algebra 101         3       3
