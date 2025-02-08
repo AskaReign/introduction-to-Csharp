@@ -9,3 +9,10 @@ When you need to find a book, a public library is a good place to look. After al
 - Developers typically keep related methods together in a single class.
 ### Even data types are part of the .NET Class Library
 - For example, the string class has methods for converting text to uppercase and lowercase (ToUpper and ToLower).
+
+## :Call the methods of a .NET class
+```C#
+Random dice = new Random();
+int roll = dice.Next(1, 7);
+Console.WriteLine(roll);
+```
