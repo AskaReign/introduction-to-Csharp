@@ -11,8 +11,12 @@ dotnet new console -o ./CsharpProjects/TestProject
 > [!NOTE]
 > Command **arguments** are optional parameters that can be used to provide additional information.
   
-#### ✔️ The code below will create a new console application in the current working directory
+#### The code below will create a new console application in the current working directory
 ```Bash
 dotnet new console 
 ```
 
+###  🟢 To compile a build of your application, enter the following command at the Terminal command prompt:
+```bash
+dotnet build
+```
