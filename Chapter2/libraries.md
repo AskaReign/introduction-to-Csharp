@@ -17,7 +17,7 @@ int roll = dice.Next(1, 7);
 Console.WriteLine(roll);
 ```
 - An instance of a class is called an **object**.
-- In this example, **dice** in an object of the class **Random**.
+- In this example, **dice** in an object of the **Random** class.
 
 ## 🟢 Stateful versus stateless methods
 - In software development projects, the term **state** is used to describe the **condition of the execution environment** at a specific moment in time.
