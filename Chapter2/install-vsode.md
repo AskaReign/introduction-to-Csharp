@@ -1,0 +1,11 @@
+# Install and Configure Visual Studio Code for C# Development
+
+###  🟢 The following .NET CLI command will create a new console application in the specified folder location:
+```Bash
+dotnet new console -o ./CsharpProjects/TestProject
+```
+- The **driver:** dotnet in this example.
+- The **command:** new console in this example.
+- The command **arguments**: -o ./CsharpProjects/TestProject in this example.
+- **-o** stands for **output directory**. It specifies where the new project will be created.
+
