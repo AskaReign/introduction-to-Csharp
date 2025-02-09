@@ -50,3 +50,8 @@ Console.WriteLine(roll);
 
 > [!NOTE]
 > A single class can support **both** stateful and stateless methods. However, when you need to call stateful methods, you must first create an **instance** of the class so that the   method can access state.
+
+## 🟢 Return values and parameters of methods
+> [!NOTE]
+> Often times, the terms **'parameter'** and **'argument'** are used interchangeably. However, **'parameter'** refers to the variable that's being used inside the method.
+> An **'argument'** is the value that's passed when the method is called.
