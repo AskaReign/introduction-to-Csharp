@@ -11,10 +11,16 @@ When you need to find a book, a public library is a good place to look. After al
 - For example, the string class has methods for converting text to uppercase and lowercase (ToUpper and ToLower).
 
 ## 🟢 Call the methods of a .NET class
+In this case, the Next() method is called **with** input parameters:
 ```C#
 Random dice = new Random();
 int roll = dice.Next(1, 7);
 Console.WriteLine(roll);
+```
+In this case, the Next() method is called **without** input parameters:
+```C#
+Random dice = new Random();
+int roll = dice.Next();
 ```
 - An instance of a class is called an **object**.
 - In this example, **dice** in an object of the **Random** class.
