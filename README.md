@@ -1,6 +1,6 @@
 # Foundational C# with Microsoft
 
-## [:one: Write Your First Code Using C#](https://github.com/AskaReign/Foundational-Csharp-with-Microsoft/tree/main/Chapter1)
+## [:one: Write Your First Code Using C#](https://github.com/AskaReign/Foundational-Csharp-with-Microsoft/tree/main/Chapter1) ✔️
 
 - 1. [x] Write your first C# code
 - 2. [x] Store and Retrieve Data Using Literal and Variable Values
@@ -18,7 +18,7 @@
 
 [----------------------------------------------------------------]:#
 
-## :two: Create and Run Simple C# Console Applications
+## :two: Create and Run Simple C# Console Applications ⏳
 - 1. [x] Install and Configure Visual Studio Code
 - 2. [x] Call Methods from the .NET Class Library using C#
 - 3. [x] Add Decision Logic to Your Code Using if, else and else if Statements
