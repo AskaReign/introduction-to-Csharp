@@ -21,7 +21,8 @@
 ## :two: Create and Run Simple C# Console Applications
 - 1. [x] Install and Configure Visual Studio Code
 - 2. [x] Call Methods from the .NET Class Library using C#
-- 3. [x] Add Decision Logic to Your Code Using if, else and else if Statements 
+- 3. [x] Add Decision Logic to Your Code Using if, else and else if Statements
+- 4. [ ] Store and Iterate Through Sequences of Data Using Arrays and the foreach Statement in
 
 
 ### Chapter Projects
